@@ -1,0 +1,1593 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Frizerski salon A&L | Beograd</title>
+<meta name="description" content="Frizerski salon A&L – profesionalna nega i stilizovanje kose u Beogradu.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+    --black:#12110f;
+    --dark:#191816;
+    --cream:#f5f0e8;
+    --cream2:#ebe2d5;
+    --gold:#b99a6b;
+    --gold2:#d0b78f;
+    --text:#f9f6f0;
+    --muted:#aaa39a;
+    --darktext:#26231f;
+    --darkmuted:#716b63;
+    --border:rgba(255,255,255,.12);
+    --darkborder:rgba(18,17,15,.12);
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:"DM Sans",sans-serif;
+    background:var(--black);
+    color:var(--text);
+    overflow-x:hidden;
+}
+
+a{
+    color:inherit;
+    text-decoration:none;
+}
+
+img{
+    width:100%;
+    display:block;
+}
+
+.container{
+    width:min(1180px,calc(100% - 40px));
+    margin:auto;
+}
+
+/* ================= HEADER ================= */
+
+header{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    z-index:1000;
+    padding:23px 0;
+    transition:.35s ease;
+}
+
+header.scrolled{
+    background:rgba(18,17,15,.94);
+    backdrop-filter:blur(18px);
+    border-bottom:1px solid var(--border);
+}
+
+.nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-family:"Playfair Display",serif;
+    font-size:28px;
+    letter-spacing:3px;
+}
+
+.logo small{
+    display:block;
+    font-family:"DM Sans",sans-serif;
+    font-size:8px;
+    letter-spacing:4px;
+    color:var(--gold);
+    margin-top:-3px;
+}
+
+.nav-links{
+    display:flex;
+    align-items:center;
+    gap:30px;
+    list-style:none;
+}
+
+.nav-links a{
+    font-size:12px;
+    color:#ddd7ce;
+    transition:.25s;
+}
+
+.nav-links a:hover{
+    color:var(--gold2);
+}
+
+.nav-button{
+    border:1px solid var(--gold);
+    padding:12px 19px;
+}
+
+.nav-button:hover{
+    background:var(--gold);
+    color:var(--black)!important;
+}
+
+.menu{
+    display:none;
+    background:none;
+    border:0;
+    color:white;
+    font-size:27px;
+    cursor:pointer;
+}
+
+/* ================= HERO ================= */
+
+.hero{
+    min-height:100vh;
+    position:relative;
+    display:flex;
+    align-items:center;
+    overflow:hidden;
+}
+
+.hero-bg{
+    position:absolute;
+    inset:0;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(18,17,15,.96) 0%,
+            rgba(18,17,15,.82) 43%,
+            rgba(18,17,15,.25) 100%
+        ),
+        url("https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=1900&q=90")
+        center/cover;
+
+    transform:scale(1.02);
+}
+
+.hero-content{
+    position:relative;
+    z-index:2;
+    max-width:700px;
+    padding-top:70px;
+}
+
+.eyebrow{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    color:var(--gold2);
+    text-transform:uppercase;
+    letter-spacing:4px;
+    font-size:10px;
+    font-weight:700;
+    margin-bottom:25px;
+}
+
+.eyebrow:before{
+    content:"";
+    width:38px;
+    height:1px;
+    background:var(--gold);
+}
+
+.hero h1{
+    font-family:"Playfair Display",serif;
+    font-size:clamp(65px,8vw,108px);
+    font-weight:500;
+    line-height:.9;
+    letter-spacing:-4px;
+    margin-bottom:30px;
+}
+
+.hero h1 span{
+    color:var(--gold2);
+    font-style:italic;
+}
+
+.hero-description{
+    color:#c7c1b8;
+    max-width:520px;
+    font-size:15px;
+    line-height:1.9;
+    margin-bottom:34px;
+}
+
+.buttons{
+    display:flex;
+    gap:12px;
+    flex-wrap:wrap;
+}
+
+.btn{
+    min-height:52px;
+    padding:0 27px;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    font-size:12px;
+    font-weight:700;
+    transition:.3s;
+}
+
+.btn-gold{
+    background:var(--gold);
+    color:var(--black);
+}
+
+.btn-gold:hover{
+    background:var(--gold2);
+    transform:translateY(-3px);
+}
+
+.btn-outline{
+    border:1px solid rgba(255,255,255,.28);
+}
+
+.btn-outline:hover{
+    border-color:var(--gold);
+    color:var(--gold2);
+}
+
+.hero-bottom{
+    position:absolute;
+    bottom:32px;
+    left:0;
+    right:0;
+    z-index:3;
+}
+
+.hero-info{
+    display:flex;
+    justify-content:space-between;
+    color:#aaa39b;
+    font-size:11px;
+    text-transform:uppercase;
+    letter-spacing:1px;
+}
+
+.rating{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.rating strong{
+    color:white;
+    font-size:16px;
+}
+
+.stars{
+    color:var(--gold2);
+    letter-spacing:2px;
+}
+
+/* ================= INTRO ================= */
+
+.intro{
+    background:var(--cream);
+    color:var(--darktext);
+    padding:130px 0;
+}
+
+.intro-grid{
+    display:grid;
+    grid-template-columns:.7fr 1.3fr;
+    gap:90px;
+    align-items:center;
+}
+
+.big-number{
+    font-family:"Playfair Display",serif;
+    font-size:170px;
+    line-height:.8;
+    color:rgba(18,17,15,.07);
+}
+
+.dark-eyebrow{
+    color:#9b7d51;
+}
+
+.intro h2{
+    font-family:"Playfair Display",serif;
+    font-size:clamp(45px,5vw,70px);
+    line-height:1;
+    font-weight:500;
+    margin-bottom:27px;
+}
+
+.intro h2 em{
+    color:#977a50;
+}
+
+.intro p{
+    max-width:650px;
+    color:var(--darkmuted);
+    line-height:1.9;
+    font-size:15px;
+}
+
+/* ================= STATS ================= */
+
+.stats{
+    background:var(--cream2);
+    color:var(--darktext);
+    border-top:1px solid var(--darkborder);
+    border-bottom:1px solid var(--darkborder);
+}
+
+.stats-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+}
+
+.stat{
+    text-align:center;
+    padding:55px 20px;
+    border-right:1px solid var(--darkborder);
+}
+
+.stat:last-child{
+    border-right:0;
+}
+
+.stat strong{
+    display:block;
+    font-family:"Playfair Display",serif;
+    font-size:50px;
+    font-weight:500;
+    color:#95784f;
+}
+
+.stat span{
+    display:block;
+    margin-top:5px;
+    color:var(--darkmuted);
+    font-size:11px;
+    text-transform:uppercase;
+    letter-spacing:2px;
+}
+
+/* ================= SERVICES ================= */
+
+.services{
+    background:var(--dark);
+    padding:120px 0;
+}
+
+.section-heading{
+    margin-bottom:60px;
+}
+
+.section-heading h2{
+    font-family:"Playfair Display",serif;
+    font-size:clamp(45px,5vw,70px);
+    line-height:1;
+    font-weight:500;
+}
+
+.section-heading h2 em{
+    color:var(--gold2);
+}
+
+.service-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    border:1px solid var(--border);
+}
+
+.service{
+    min-height:270px;
+    padding:35px;
+    border-right:1px solid var(--border);
+    border-bottom:1px solid var(--border);
+    position:relative;
+    transition:.35s;
+}
+
+.service:nth-child(3n){
+    border-right:0;
+}
+
+.service:nth-child(n+4){
+    border-bottom:0;
+}
+
+.service:hover{
+    background:#211f1c;
+}
+
+.service-number{
+    color:var(--gold);
+    font-size:10px;
+    letter-spacing:3px;
+    margin-bottom:55px;
+}
+
+.service h3{
+    font-family:"Playfair Display",serif;
+    font-size:28px;
+    font-weight:500;
+    margin-bottom:10px;
+}
+
+.service p{
+    color:var(--muted);
+    font-size:13px;
+    line-height:1.7;
+    max-width:270px;
+}
+
+.arrow{
+    position:absolute;
+    right:28px;
+    bottom:24px;
+    color:var(--gold);
+    font-size:20px;
+}
+
+/* ================= SHOWCASE ================= */
+
+.showcase{
+    background:var(--cream);
+    color:var(--darktext);
+    padding:120px 0;
+}
+
+.showcase-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:80px;
+    align-items:center;
+}
+
+.showcase-image{
+    height:600px;
+    object-fit:cover;
+}
+
+.showcase h2{
+    font-family:"Playfair Display",serif;
+    font-size:clamp(45px,5vw,68px);
+    line-height:1;
+    font-weight:500;
+    margin-bottom:25px;
+}
+
+.showcase h2 em{
+    color:#94774e;
+}
+
+.showcase-text{
+    color:var(--darkmuted);
+    line-height:1.9;
+    font-size:14px;
+    margin-bottom:35px;
+}
+
+.points{
+    border-top:1px solid var(--darkborder);
+}
+
+.point{
+    padding:20px 0;
+    border-bottom:1px solid var(--darkborder);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.point span:first-child{
+    font-family:"Playfair Display",serif;
+    font-size:19px;
+}
+
+.point span:last-child{
+    color:#9b7d51;
+}
+
+/* ================= GALLERY ================= */
+
+.gallery{
+    background:var(--black);
+    padding:120px 0;
+}
+
+.gallery-heading{
+    text-align:center;
+    margin-bottom:55px;
+}
+
+.gallery-heading h2{
+    font-family:"Playfair Display",serif;
+    font-size:clamp(45px,5vw,70px);
+    font-weight:500;
+}
+
+.gallery-heading h2 em{
+    color:var(--gold2);
+}
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns:1.2fr .8fr .8fr;
+    grid-template-rows:280px 280px;
+    gap:12px;
+}
+
+.gallery-item{
+    overflow:hidden;
+}
+
+.gallery-item:first-child{
+    grid-row:span 2;
+}
+
+.gallery-item img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:.6s;
+}
+
+.gallery-item:hover img{
+    transform:scale(1.07);
+}
+
+/* ================= REVIEWS ================= */
+
+.reviews{
+    background:var(--cream);
+    color:var(--darktext);
+    padding:120px 0;
+    text-align:center;
+}
+
+.review-score{
+    font-family:"Playfair Display",serif;
+    font-size:100px;
+    line-height:.8;
+}
+
+.review-stars{
+    color:#a28152;
+    letter-spacing:5px;
+    font-size:19px;
+    margin:20px 0;
+}
+
+.reviews h2{
+    font-family:"Playfair Display",serif;
+    font-size:50px;
+    font-weight:500;
+}
+
+.reviews-sub{
+    color:var(--darkmuted);
+    margin:12px 0 50px;
+}
+
+.review-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:15px;
+    text-align:left;
+}
+
+.review{
+    background:white;
+    padding:30px;
+    min-height:220px;
+}
+
+.review .small-stars{
+    color:#a28152;
+    margin-bottom:20px;
+}
+
+.review p{
+    color:#635e58;
+    font-size:13px;
+    line-height:1.8;
+    margin-bottom:25px;
+}
+
+.review strong{
+    font-size:12px;
+}
+
+/* ================= CONTACT ================= */
+
+.contact{
+    background:var(--dark);
+    padding:120px 0;
+}
+
+.contact-grid{
+    display:grid;
+    grid-template-columns:1.1fr .9fr;
+    gap:90px;
+    align-items:center;
+}
+
+.contact h2{
+    font-family:"Playfair Display",serif;
+    font-size:clamp(48px,6vw,78px);
+    line-height:.95;
+    font-weight:500;
+    margin-bottom:25px;
+}
+
+.contact h2 em{
+    color:var(--gold2);
+}
+
+.contact-description{
+    color:var(--muted);
+    max-width:500px;
+    line-height:1.8;
+    font-size:14px;
+    margin-bottom:35px;
+}
+
+.details{
+    border-top:1px solid var(--border);
+}
+
+.detail{
+    padding:20px 0;
+    border-bottom:1px solid var(--border);
+    display:flex;
+    justify-content:space-between;
+    gap:20px;
+    font-size:13px;
+}
+
+.detail span:first-child{
+    color:var(--muted);
+}
+
+.detail span:last-child{
+    text-align:right;
+}
+
+.contact-card{
+    background:#141311;
+    border:1px solid var(--border);
+    padding:45px;
+}
+
+.contact-card h3{
+    font-family:"Playfair Display",serif;
+    font-size:33px;
+    margin-bottom:10px;
+}
+
+.contact-card p{
+    color:var(--muted);
+    font-size:13px;
+    line-height:1.7;
+    margin-bottom:25px;
+}
+
+.contact-card .btn{
+    width:100%;
+    margin-bottom:10px;
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+    background:var(--black);
+    border-top:1px solid var(--border);
+    padding:30px 0;
+}
+
+.footer{
+    display:flex;
+    justify-content:space-between;
+    color:#77716a;
+    font-size:11px;
+}
+
+.footer strong{
+    font-family:"Playfair Display",serif;
+    color:white;
+    font-size:20px;
+}
+
+/* ================= MOBILE ================= */
+
+@media(max-width:900px){
+
+    .nav-links{
+        position:fixed;
+        top:75px;
+        left:15px;
+        right:15px;
+        background:#191816;
+        border:1px solid var(--border);
+        padding:25px;
+        display:flex;
+        flex-direction:column;
+        gap:20px;
+        opacity:0;
+        transform:translateY(-15px);
+        pointer-events:none;
+        transition:.3s;
+    }
+
+    .nav-links.active{
+        opacity:1;
+        transform:translateY(0);
+        pointer-events:auto;
+    }
+
+    .menu{
+        display:block;
+    }
+
+    .intro-grid,
+    .showcase-grid,
+    .contact-grid{
+        grid-template-columns:1fr;
+    }
+
+    .big-number{
+        display:none;
+    }
+
+    .service-grid{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .service:nth-child(3n){
+        border-right:1px solid var(--border);
+    }
+
+    .service:nth-child(2n){
+        border-right:0;
+    }
+
+    .service:nth-child(n+4){
+        border-bottom:1px solid var(--border);
+    }
+
+    .service:last-child,
+    .service:nth-last-child(2){
+        border-bottom:0;
+    }
+
+    .review-grid{
+        grid-template-columns:1fr;
+    }
+
+    .contact-grid{
+        gap:50px;
+    }
+}
+
+@media(max-width:600px){
+
+    .container{
+        width:calc(100% - 28px);
+    }
+
+    .hero{
+        min-height:850px;
+    }
+
+    .hero-bg{
+        background:
+        linear-gradient(
+            180deg,
+            rgba(18,17,15,.65),
+            rgba(18,17,15,.96)
+        ),
+        url("https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=1200&q=90")
+        center/cover;
+    }
+
+    .hero h1{
+        font-size:60px;
+        letter-spacing:-2px;
+    }
+
+    .hero-description{
+        font-size:14px;
+    }
+
+    .hero-info{
+        display:none;
+    }
+
+    .stats-grid{
+        grid-template-columns:1fr;
+    }
+
+    .stat{
+        border-right:0;
+        border-bottom:1px solid var(--darkborder);
+    }
+
+    .stat:last-child{
+        border-bottom:0;
+    }
+
+    .service-grid{
+        grid-template-columns:1fr;
+    }
+
+    .service{
+        border-right:0!important;
+        border-bottom:1px solid var(--border)!important;
+    }
+
+    .service:last-child{
+        border-bottom:0!important;
+    }
+
+    .showcase-image{
+        height:400px;
+    }
+
+    .gallery-grid{
+        grid-template-columns:1fr 1fr;
+        grid-template-rows:220px 180px 180px;
+    }
+
+    .gallery-item:first-child{
+        grid-column:span 2;
+        grid-row:auto;
+    }
+
+    .contact-card{
+        padding:30px 22px;
+    }
+
+    .detail{
+        flex-direction:column;
+        gap:6px;
+    }
+
+    .detail span:last-child{
+        text-align:left;
+    }
+
+    .footer{
+        flex-direction:column;
+        text-align:center;
+        gap:12px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header id="header">
+<div class="container">
+
+<nav class="nav">
+
+<a href="#home" class="logo">
+A&L
+<small>FRIZERSKI SALON</small>
+</a>
+
+<ul class="nav-links" id="navLinks">
+<li><a href="#home">Početna</a></li>
+<li><a href="#about">O nama</a></li>
+<li><a href="#services">Usluge</a></li>
+<li><a href="#gallery">Galerija</a></li>
+<li><a href="#reviews">Recenzije</a></li>
+<li><a href="#contact" class="nav-button">Zakaži termin</a></li>
+</ul>
+
+<button class="menu" id="menuBtn">☰</button>
+
+</nav>
+
+</div>
+</header>
+
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+<div class="hero-bg"></div>
+
+<div class="container">
+
+<div class="hero-content">
+
+<div class="eyebrow">
+Frizerski salon · Beograd
+</div>
+
+<h1>
+Vaš stil.
+<span>Naš potpis.</span>
+</h1>
+
+<p class="hero-description">
+Mesto gde profesionalnost, pažnja prema detaljima
+i individualni stil dolaze zajedno.
+Dobrodošli u Frizerski salon A&L.
+</p>
+
+<div class="buttons">
+
+<a href="tel:062264344" class="btn btn-gold">
+Zakaži termin
+</a>
+
+<a href="#gallery" class="btn btn-outline">
+Pogledaj galeriju
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+
+<div class="hero-bottom">
+
+<div class="container">
+
+<div class="hero-info">
+
+<div>
+Salvadora Aljendea 1b · Beograd
+</div>
+
+<div class="rating">
+<strong>4.4</strong>
+<span class="stars">★★★★★</span>
+<span>166 recenzija</span>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- INTRO -->
+
+<section class="intro" id="about">
+
+<div class="container">
+
+<div class="intro-grid">
+
+<div class="big-number">
+01
+</div>
+
+<div>
+
+<div class="eyebrow dark-eyebrow">
+O salonu
+</div>
+
+<h2>
+Lepota počinje
+sa pravim
+<em>stilom.</em>
+</h2>
+
+<p>
+Frizerski salon A&L pruža profesionalan pristup
+svakom klijentu. Naš cilj je da se osećate prijatno,
+sigurno i zadovoljno svojim izgledom – od trenutka
+kada uđete u salon do završnog detalja.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- STATS -->
+
+<section class="stats">
+
+<div class="container">
+
+<div class="stats-grid">
+
+<div class="stat">
+<strong>4.4</strong>
+<span>Google ocena</span>
+</div>
+
+<div class="stat">
+<strong>166</strong>
+<span>Recenzija</span>
+</div>
+
+<div class="stat">
+<strong>100%</strong>
+<span>Posvećenost klijentu</span>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- SERVICES -->
+
+<section class="services" id="services">
+
+<div class="container">
+
+<div class="section-heading">
+
+<div class="eyebrow">
+Naše usluge
+</div>
+
+<h2>
+Sve za vaš
+<em>savršeni stil.</em>
+</h2>
+
+</div>
+
+
+<div class="service-grid">
+
+<div class="service">
+
+<div class="service-number">
+01 / STYLE
+</div>
+
+<h3>Šišanje</h3>
+
+<p>
+Precizno oblikovanje i šišanje
+prilagođeno vašem stilu.
+</p>
+
+<div class="arrow">→</div>
+
+</div>
+
+
+<div class="service">
+
+<div class="service-number">
+02 / HAIR
+</div>
+
+<h3>Feniranje</h3>
+
+<p>
+Profesionalno stilizovanje za
+svakodnevni ili poseban izgled.
+</p>
+
+<div class="arrow">→</div>
+
+</div>
+
+
+<div class="service">
+
+<div class="service-number">
+03 / COLOR
+</div>
+
+<h3>Farbanje</h3>
+
+<p>
+Pažljivo odabrane nijanse i
+tehnike prilagođene vašoj kosi.
+</p>
+
+<div class="arrow">→</div>
+
+</div>
+
+
+<div class="service">
+
+<div class="service-number">
+04 / CARE
+</div>
+
+<h3>Nega kose</h3>
+
+<p>
+Tretmani namenjeni zdravijem,
+mekšem i lepšem izgledu kose.
+</p>
+
+<div class="arrow">→</div>
+
+</div>
+
+
+<div class="service">
+
+<div class="service-number">
+05 / LOOK
+</div>
+
+<h3>Styling</h3>
+
+<p>
+Frizure i styling za događaje,
+proslave i posebne prilike.
+</p>
+
+<div class="arrow">→</div>
+
+</div>
+
+
+<div class="service">
+
+<div class="service-number">
+06 / CONSULT</div>
+
+<h3>Konsultacije</h3>
+
+<p>
+Dogovor oko željenog izgleda
+i najboljeg rešenja za vas.
+</p>
+
+<div class="arrow">→</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- SHOWCASE -->
+
+<section class="showcase">
+
+<div class="container">
+
+<div class="showcase-grid">
+
+<img
+class="showcase-image"
+src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1000&q=90"
+alt="Frizerski salon"
+>
+
+<div>
+
+<div class="eyebrow dark-eyebrow">
+Naš pristup
+</div>
+
+<h2>
+Detalji prave
+<em>razliku.</em>
+</h2>
+
+<p class="showcase-text">
+Svaka kosa je drugačija. Zato ne postoji jedan
+isti pristup za svakog klijenta. Razgovor,
+razumevanje želja i pažnja prema detaljima
+čine osnovu dobrog rezultata.
+</p>
+
+<div class="points">
+
+<div class="point">
+<span>Individualni pristup</span>
+<span>01</span>
+</div>
+
+<div class="point">
+<span>Profesionalnost</span>
+<span>02</span>
+</div>
+
+<div class="point">
+<span>Pažnja prema detaljima</span>
+<span>03</span>
+</div>
+
+<div class="point">
+<span>Prijatan ambijent</span>
+<span>04</span>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- GALLERY -->
+
+<section class="gallery" id="gallery">
+
+<div class="container">
+
+<div class="gallery-heading">
+
+<div class="eyebrow" style="justify-content:center">
+Galerija
+</div>
+
+<h2>
+Inspiracija za vaš
+<em>sledeći look.</em>
+</h2>
+
+</div>
+
+
+<div class="gallery-grid">
+
+<div class="gallery-item">
+<img
+src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=900&q=90"
+alt="Hair styling"
+>
+</div>
+
+<div class="gallery-item">
+<img
+src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=700&q=90"
+alt="Hair style"
+>
+</div>
+
+<div class="gallery-item">
+<img
+src="https://images.unsplash.com/photo-1560869713-7d0a29430803?auto=format&fit=crop&w=700&q=90"
+alt="Hair"
+>
+</div>
+
+<div class="gallery-item">
+<img
+src="https://images.unsplash.com/photo-1600948836101-f9ffda59d250?auto=format&fit=crop&w=700&q=90"
+alt="Salon"
+>
+</div>
+
+<div class="gallery-item">
+<img
+src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=700&q=90"
+alt="Salon interior"
+>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- REVIEWS -->
+
+<section class="reviews" id="reviews">
+
+<div class="container">
+
+<div class="review-score">
+4.4
+</div>
+
+<div class="review-stars">
+★★★★★
+</div>
+
+<h2>
+Klijenti govore.
+</h2>
+
+<p class="reviews-sub">
+166 Google recenzija
+</p>
+
+
+<div class="review-grid">
+
+<div class="review">
+
+<div class="small-stars">
+★★★★★
+</div>
+
+<p>
+„Najbolji frizerski salon u okolini.
+Osoblje je veoma ljubazno i pravi su
+profesionalci u svom poslu. Sve pohvale.”
+</p>
+
+<strong>
+Aleksandar Đorđević
+</strong>
+
+</div>
+
+
+<div class="review">
+
+<div class="small-stars">
+★★★★★
+</div>
+
+<p>
+„Kvalitetna usluga i ljubazno osoblje,
+uvek dobro raspoloženi. Svaka preporuka.”
+</p>
+
+<strong>
+Milorad Labudović
+</strong>
+
+</div>
+
+
+<div class="review">
+
+<div class="small-stars">
+★★★★★
+</div>
+
+<p>
+„Mene šiša Nina i veoma sam zadovoljan.”
+</p>
+
+<strong>
+Dušan Maksimović
+</strong>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+<div class="container">
+
+<div class="contact-grid">
+
+<div>
+
+<div class="eyebrow">
+Posetite nas
+</div>
+
+<h2>
+Vreme je za
+<em>novi look.</em>
+</h2>
+
+<p class="contact-description">
+Pozovite nas i rezervišite svoj termin.
+Radujemo se vašoj poseti.
+</p>
+
+<div class="details">
+
+<div class="detail">
+<span>Adresa</span>
+<span>
+Salvadora Aljendea 1b<br>
+Beograd
+</span>
+</div>
+
+<div class="detail">
+<span>Telefon</span>
+<span>
+062 264 344
+</span>
+</div>
+
+<div class="detail">
+<span>Radno vreme</span>
+<span>
+Do 20:00
+</span>
+</div>
+
+</div>
+
+</div>
+
+
+<div class="contact-card">
+
+<h3>Zakažite termin</h3>
+
+<p>
+Pozovite salon i proverite dostupne
+termine za vašu sledeću posetu.
+</p>
+
+<a
+href="tel:062264344"
+class="btn btn-gold"
+>
+062 264 344
+</a>
+
+<a
+href="https://www.google.com/maps/search/?api=1&query=Salvadora+Aljendea+1b,+Beograd"
+target="_blank"
+class="btn btn-outline"
+>
+Otvori lokaciju →
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+<div class="container">
+
+<div class="footer">
+
+<strong>A&L</strong>
+
+<span>
+Salvadora Aljendea 1b · Beograd
+</span>
+
+<span>
+© 2026 Frizerski salon A&L
+</span>
+
+</div>
+
+</div>
+
+</footer>
+
+
+<script>
+
+const header = document.getElementById("header");
+
+window.addEventListener("scroll", () => {
+
+    if(window.scrollY > 30){
+        header.classList.add("scrolled");
+    }else{
+        header.classList.remove("scrolled");
+    }
+
+});
+
+
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", () => {
+
+    navLinks.classList.toggle("active");
+
+    menuBtn.textContent =
+        navLinks.classList.contains("active")
+        ? "✕"
+        : "☰";
+
+});
+
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+
+    link.addEventListener("click", () => {
+
+        navLinks.classList.remove("active");
+        menuBtn.textContent = "☰";
+
+    });
+
+});
+
+
+const revealElements = document.querySelectorAll(
+    ".service, .review, .gallery-item, .point, .contact-card"
+);
+
+const observer = new IntersectionObserver(
+    entries => {
+
+        entries.forEach(entry => {
+
+            if(entry.isIntersecting){
+
+                entry.target.style.opacity = "1";
+                entry.target.style.transform = "translateY(0)";
+
+            }
+
+        });
+
+    },
+    {
+        threshold:.1
+    }
+);
+
+
+revealElements.forEach(element => {
+
+    element.style.opacity = "0";
+    element.style.transform = "translateY(25px)";
+    element.style.transition =
+        "opacity .7s ease, transform .7s ease";
+
+    observer.observe(element);
+
+});
+
+</script>
+
+</body>
+</html>
